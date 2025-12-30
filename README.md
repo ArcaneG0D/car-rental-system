@@ -134,19 +134,6 @@ to verify persistence
 
 ---
 
-## 💡 Notes / Tips
-
-- Hibernate prints SQL by default. To hide, set:
-
-```xml
-<property name="hibernate.show_sql">false</property>
-```
-
-- For clean console experience, disable WARN/INFO logs via `log4j.properties`  
-- Only Car CRUD implemented in console; User, Booking, Payment entities ready for future expansion  
-
----
-
 ## 🔮 Future Enhancements
 
 - Full console CRUD for User, Booking, Payment  
